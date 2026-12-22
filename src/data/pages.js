@@ -101,7 +101,7 @@ export const pages = [
       },
       {
         h: 'Officiële website',
-        p: ['De enige officiële website van Omni IPTV is omniptv.com. Twijfelt u over een website of een bericht dat ons merk gebruikt? Neem dan contact met ons op voordat u betaalt.'],
+        p: ['De enige officiële website van Omni IPTV is omniptv-tv.com. Twijfelt u over een website of een bericht dat ons merk gebruikt? Neem dan contact met ons op voordat u betaalt.'],
       },
     ],
   },

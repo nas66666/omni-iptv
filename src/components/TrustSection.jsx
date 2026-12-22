@@ -21,7 +21,7 @@ export default function TrustSection() {
           <h3 className="font-display text-2xl font-bold sm:text-3xl">Controleer dat u op de juiste website bent</h3>
           <p className="mt-5 leading-relaxed text-zinc-300">
             Helaas trekt de IPTV-markt ook nepwebsites aan die bekende namen kopiëren. Daarom zwart op wit: de enige officiële
-            website van Omni IPTV is <strong className="text-white">omniptv.com</strong>.
+            website van Omni IPTV is <strong className="text-white">omniptv-tv.com</strong>.
           </p>
           <p className="mt-4 leading-relaxed text-zinc-300">
             Domeinen met extra streepjes of andere extensies zijn <strong className="text-white">niet</strong> van ons. Wij zijn

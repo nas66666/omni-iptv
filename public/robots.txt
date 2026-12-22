@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://omniptv-tv.com/sitemap-index.xml
