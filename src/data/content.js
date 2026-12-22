@@ -2,7 +2,7 @@ export const brand = { name: 'Omni IPTV', tagline: 'Elk scherm. Eén abonnement.
 
 // WhatsApp number that receives orders: digits only, with country code, no + or spaces (e.g. '447477220000').
 // REQUIRED: while empty, WhatsApp asks the customer to pick a contact and the order never reaches you.
-export const whatsappNumber = '';
+export const whatsappNumber = '212766024332';
 const waNumber = whatsappNumber.replace(/\D/g, '');
 if (!waNumber && import.meta.env?.DEV) console.warn('whatsappNumber is leeg in src/data/content.js: bestellingen komen niet bij u aan.');
 
