@@ -1,22 +1,41 @@
 export const brand = { name: 'Omni IPTV', tagline: 'Elk scherm. Eén abonnement.' };
 
-// WhatsApp number that receives orders: digits only, with country code, no + or spaces (e.g. '31612345678').
-// Left empty, WhatsApp opens with the message ready and the customer picks the contact.
+// WhatsApp number that receives orders: digits only, with country code, no + or spaces (e.g. '447477220000').
+// REQUIRED: while empty, WhatsApp asks the customer to pick a contact and the order never reaches you.
 export const whatsappNumber = '';
+const waNumber = whatsappNumber.replace(/\D/g, '');
+if (!waNumber && import.meta.env?.DEV) console.warn('whatsappNumber is leeg in src/data/content.js: bestellingen komen niet bij u aan.');
 
-export const whatsappUrl = (text) => `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;
+export const whatsappUrl = (text) => `https://wa.me/${waNumber}?text=${encodeURIComponent(text)}`;
 
-export function whatsappOrderUrl({ plan, price, name, email, device, note }) {
+// Opens WhatsApp in a way that works on phones (app) and desktop (new tab), without popup blockers swallowing it.
+export function openWhatsApp(url) {
+  const mobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+  if (mobile) {
+    window.location.href = url;
+    return;
+  }
+  const win = window.open(url, '_blank');
+  if (win) win.opener = null;
+  else window.location.href = url;
+}
+
+// Short order reference so you can match the WhatsApp message to the payment.
+export const newOrderId = () => `OMNI-${Date.now().toString(36).toUpperCase().slice(-6)}`;
+
+export function whatsappOrderUrl({ orderId, plan, price, name, email, device, note }) {
+  const clean = (v) => (v ?? '').toString().trim();
   const lines = [
     'Hallo Omni IPTV, ik wil graag bestellen:',
     '',
-    `Pakket: ${plan.tier} – ${plan.duration}${plan.bonus ? ` (${plan.bonus})` : ''}`,
+    orderId && `Bestelnummer: ${orderId}`,
+    `Pakket: ${plan.tier} - ${plan.duration}${plan.bonus ? ` (${plan.bonus})` : ''}`,
     `Prijs: €${price}`,
-    name && `Naam: ${name}`,
-    email && `E-mail: ${email}`,
-    device && `Apparaat: ${device}`,
-    note && `Opmerking: ${note}`,
-  ].filter((l) => l !== false && l !== undefined && l !== null);
+    clean(name) && `Naam: ${clean(name)}`,
+    clean(email) && `E-mail: ${clean(email)}`,
+    clean(device) && `Apparaat: ${clean(device)}`,
+    clean(note) && `Opmerking: ${clean(note)}`,
+  ].filter((l) => typeof l === 'string');
   return whatsappUrl(lines.join('\n'));
 }
 

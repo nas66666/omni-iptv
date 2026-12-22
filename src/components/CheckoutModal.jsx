@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { X, CheckCircle2, MessageCircle } from 'lucide-react';
-import { whatsappOrderUrl } from '../data/content.js';
+import { whatsappOrderUrl, openWhatsApp, newOrderId } from '../data/content.js';
 
 const deviceOptions = ['Smart TV', 'Amazon Fire TV Stick', 'Android box', 'Apple TV', 'Telefoon of tablet', 'MAG box', 'Computer'];
 
@@ -8,6 +8,8 @@ export default function CheckoutModal({ selection, onClose }) {
   const { plan, price } = selection;
   const [form, setForm] = useState({ name: '', email: '', device: deviceOptions[0], note: '' });
   const [done, setDone] = useState(false);
+  const [orderId] = useState(newOrderId);
+  const orderUrl = () => whatsappOrderUrl({ orderId, plan, price, ...form });
   const firstField = useRef(null);
 
   useEffect(() => {
@@ -46,11 +48,12 @@ export default function CheckoutModal({ selection, onClose }) {
           {done ? (
             <div className="py-8 text-center">
               <CheckCircle2 className="mx-auto h-12 w-12 text-emerald-400" />
-              <p className="mt-4 font-semibold">Bedankt, {form.name.split(' ')[0] || 'klant'}!</p>
+              <p className="mt-4 font-semibold">Bestelnummer {orderId}</p>
+              <p className="mt-1 font-semibold">Bedankt, {form.name.split(' ')[0] || 'klant'}!</p>
               <p className="mt-1 text-sm text-zinc-400">
                 Verstuur het klaargezette bericht in WhatsApp. Wij sturen u daar de betaalgegevens en daarna uw inloggegevens.
               </p>
-              <a href={whatsappOrderUrl({ plan, price, ...form })} target="_blank" rel="noopener noreferrer" className="mt-6 block w-full rounded-md border border-white/20 py-3 text-center text-sm font-semibold hover:bg-white/5">
+              <a href={orderUrl()} target="_blank" rel="noopener noreferrer" className="mt-6 block w-full rounded-md border border-white/20 py-3 text-center text-sm font-semibold hover:bg-white/5">
                 WhatsApp niet geopend? Klik hier
               </a>
               <button onClick={onClose} className="btn-red mt-3 w-full">Sluiten</button>
@@ -58,7 +61,7 @@ export default function CheckoutModal({ selection, onClose }) {
           ) : (
             <form onSubmit={(e) => {
               e.preventDefault();
-              window.open(whatsappOrderUrl({ plan, price, ...form }), '_blank', 'noopener,noreferrer');
+              openWhatsApp(orderUrl());
               setDone(true);
             }} className="mt-5 space-y-4">
               <label className="block">
