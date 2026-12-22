@@ -1,0 +1,126 @@
+{
+  "slots": {
+    "devices-banner": {
+      "src": "devices-banner.webp",
+      "license": "Third-party reference mockup (shows mwareTV UI, film stills and Nike/FOX/Weather Channel marks)",
+      "thirdParty": true
+    },
+    "tv-showcase": {
+      "src": "tv-showcase.webp",
+      "license": "Third-party reference photo (TCL TV with HBO Max, Disney+, YouTube, Prime Video logos and film artwork)",
+      "thirdParty": true
+    },
+    "payment-methods": {
+      "src": "payment-methods.webp",
+      "license": "Payment brand marks: OK to show for methods you actually accept; follow each provider's logo guidelines (prefer official kits)"
+    },
+    "vod-1": {
+      "src": "vod-1.webp",
+      "license": "User-supplied AI-generated artwork; shows real team/sponsor marks (ECB, PCB, BCCI kits, Nike, New Balance) and athlete look-alikes",
+      "thirdParty": true
+    },
+    "vod-2": {
+      "src": "vod-2.webp",
+      "license": "User-supplied AI-generated artwork; shows real team/sponsor marks (Mercedes, Petronas, IWC, Puma) and driver look-alikes",
+      "thirdParty": true
+    },
+    "vod-3": {
+      "src": "vod-3.webp",
+      "license": "User-supplied AI-generated artwork; shows real team/sponsor marks (NFL shield, Patriots and Panthers logos, Nike) and player look-alikes",
+      "thirdParty": true
+    },
+    "vod-4": {
+      "src": "vod-4.webp",
+      "license": "User-supplied AI-generated artwork; shows real team/sponsor marks (Nike, Asics, Adidas) and player look-alikes",
+      "thirdParty": true
+    },
+    "vod-5": {
+      "src": "vod-5.webp",
+      "license": "User-supplied AI-generated artwork; shows real team/sponsor marks (England Rugby rose, Scottish Rugby thistle, O2, Canterbury, Gilbert) and player look-alikes",
+      "thirdParty": true
+    },
+    "hero-showcase": {
+      "src": "hero-showcase.webp",
+      "license": "User-supplied image; TV UI shows real film posters (Captain Marvel, The Crown, Alita, Wonder Park, Dora)",
+      "thirdParty": true
+    },
+    "brand-logo": {
+      "src": "brand-logo.png",
+      "license": "User-supplied Omni IPTV logo (own brand)"
+    },
+    "choose-1": {
+      "src": "choose-1.webp",
+      "license": "Official key art for \"Silo\" (studio/distributor copyright), user-supplied",
+      "thirdParty": true
+    },
+    "choose-2": {
+      "src": "choose-2.webp",
+      "license": "Official key art for \"Salaam Venky\" (studio/distributor copyright), user-supplied",
+      "thirdParty": true
+    },
+    "choose-3": {
+      "src": "choose-3.webp",
+      "license": "Official key art for \"Buddy\" (studio/distributor copyright), user-supplied",
+      "thirdParty": true
+    },
+    "choose-4": {
+      "src": "choose-4.webp",
+      "license": "Official key art for \"The Odyssey\" (studio/distributor copyright), user-supplied",
+      "thirdParty": true
+    },
+    "choose-5": {
+      "src": "choose-5.webp",
+      "license": "Official key art for \"Other Mommy\" (studio/distributor copyright), user-supplied",
+      "thirdParty": true
+    },
+    "choose-6": {
+      "src": "choose-6.webp",
+      "license": "Official key art for \"Hope\" (studio/distributor copyright), user-supplied",
+      "thirdParty": true
+    },
+    "movie-1": {
+      "src": "movie-1.webp",
+      "license": "User-supplied AI-generated poster; resembles a real film poster and real actors",
+      "thirdParty": true
+    },
+    "movie-2": {
+      "src": "movie-2.webp",
+      "license": "User-supplied AI-generated poster; resembles a real film poster and real actors",
+      "thirdParty": true
+    },
+    "movie-3": {
+      "src": "movie-3.webp",
+      "license": "User-supplied AI-generated poster; resembles a real film poster and real actors",
+      "thirdParty": true
+    },
+    "movie-4": {
+      "src": "movie-4.webp",
+      "license": "User-supplied AI-generated poster; resembles a real film poster and real actors",
+      "thirdParty": true
+    },
+    "movie-5": {
+      "src": "movie-5.webp",
+      "license": "User-supplied AI-generated poster; resembles a real film poster and real actors",
+      "thirdParty": true
+    },
+    "movie-6": {
+      "src": "movie-6.webp",
+      "license": "User-supplied AI-generated poster; resembles a real film poster and real actors",
+      "thirdParty": true
+    },
+    "movie-7": {
+      "src": "movie-7.webp",
+      "license": "User-supplied AI-generated poster; resembles a real film poster and real actors",
+      "thirdParty": true
+    },
+    "movie-8": {
+      "src": "movie-8.webp",
+      "license": "User-supplied AI-generated poster; resembles a real film poster and real actors",
+      "thirdParty": true
+    },
+    "google-rating": {
+      "src": "google-rating.webp",
+      "license": "User-supplied badge with the Google G logo; owner confirms the 4.8 Google rating is their own (follow Google brand guidelines)"
+    }
+  }
+}

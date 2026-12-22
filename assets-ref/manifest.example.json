@@ -1,0 +1,8 @@
+{
+  "slots": {
+    "hero-showcase": { "src": "living-room.jpg", "license": "Own photo", "credit": "Shot in-house" },
+    "vod-1": { "src": "poster-a.png", "license": "Stock licence #12345", "credit": "Example Stock" },
+    "brand-logo": { "src": "logo.svg", "license": "Own design" },
+    "channels-grid": { "src": "reference-strip.png", "license": "Reference only", "thirdParty": true }
+  }
+}

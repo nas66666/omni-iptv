@@ -1,0 +1,170 @@
+{
+  "brand-logo": {
+    "sourceHash": "50c0617e73bc64d75265be5901015614c98d9e87c9c469440bac81f034c17e6f",
+    "configHash": "b6b7955e08d6a09ee6bf5c44e06ab4db2d4d3bfcc873d3db2748ca7b9dca117f",
+    "outputHash": "e35e5faeac1c44017474458ae54a3522d824bd1fdd3efc75b2ef08807ee65a0c",
+    "source": "brand-logo.png"
+  },
+  "choose-1": {
+    "sourceHash": "8e1bbadbd22747421a256913084c60ce9c2d151abc3aa3bc6085729c061f5e2e",
+    "configHash": "a2546cb4720a8a2561ba899ed149370dcfd9846e5d0f05a72e36db3aa738a0e3",
+    "outputHash": "5d273c4847670b1fd3bff7b547d56854a2e85bf2001cabedf271f6c9810ad66b",
+    "source": "choose-1.webp"
+  },
+  "choose-2": {
+    "sourceHash": "b0da0016289a4df312b05a84189477daff230e651f09f733ca57c9c4724f4118",
+    "configHash": "afe1f0c63b5f76ad97be38f00cf0150df6349050e55c3426ab4c15ba81742033",
+    "outputHash": "207b19edf86274bf3fd60d6778ed151260eccbbbcc4c268a1081ba9465ac548b",
+    "source": "choose-2.webp"
+  },
+  "choose-3": {
+    "sourceHash": "1f90c3e2f10d84c850f06a2d8ec195c3822ee36f1e9a8b1226f6227a31b8e87f",
+    "configHash": "6e4eda63cc1e4b3d105a81020090c48007a1add77411020ab26a3e842f443527",
+    "outputHash": "de1f87ea3f9f2c62f62a454fc255231b43b4f17612db9a025cf9e21403f9c295",
+    "source": "choose-3.webp"
+  },
+  "choose-4": {
+    "sourceHash": "597ced6b99d6f9cd91b5a580fbdd055a90e3037262d82d7cfdcfacbb1ba923b0",
+    "configHash": "9e707649170fb375f3e56fd0f3c159cbce1924ca2f2c27b9cceef8fd208f5292",
+    "outputHash": "f4732dc66f82225fb8120ead5945420d5869508c61dddad85b3015c054e7e38d",
+    "source": "choose-4.webp"
+  },
+  "choose-5": {
+    "sourceHash": "a8e00b69770a5906afca0164552815872ca7d14228f7092568aa76e769b4f1a4",
+    "configHash": "3aa6a1a1dc62b9222c073f97291da0b732514b3d1227f3ff8f63234daa96851c",
+    "outputHash": "0807d041ff2f7afa8f6e8d167f8d5aa4f29a5744e3307569b238d600471d4a7a",
+    "source": "choose-5.webp"
+  },
+  "choose-6": {
+    "sourceHash": "e69c629b3b88808de2ebedb25b492a1138138c5601e0c4c42eac72db0fc6f752",
+    "configHash": "1ac18e2bca27e711f301906e306758d2c45ccdab652bb18c7604bb23c743bd3a",
+    "outputHash": "ef156ccf45197d9411c5452c4298d4e1c740ed18bd3825a25679267816c72b97",
+    "source": "choose-6.webp"
+  },
+  "devices-banner": {
+    "sourceHash": "f70599849da4da1fde56db0f4e8bb2b32f61ae60ffd6a7b91c95b2fa47aaacf9",
+    "configHash": "c99588c1f41d904c36a1a777977f7bb77e03d4d7e0b75e8e3bc3919e5a445689",
+    "outputHash": "06a4cb4330049edd7abb3f7efb27f88c90dbae391e913ff67290d2940c9c0274",
+    "source": "devices-banner.webp"
+  },
+  "feature-1": {
+    "sourceHash": "placeholder",
+    "configHash": "83e9b767c8d1b0968c83e1554d3b0f0d2b1797ac443fa0ef60bb10104fbd0d55",
+    "outputHash": "efbc9d5a8db36eacc6260e4480914fba1c9da5daf989bc2c89cd5172f7540761",
+    "source": null
+  },
+  "feature-2": {
+    "sourceHash": "placeholder",
+    "configHash": "30bb834ad92fcca541001bde041311fdc9df7a9c6754a59642ca8493d3d5ac95",
+    "outputHash": "f0bcf19726a4cc8d1fd65cc8c170a4372440b0698c5c4bf2d3a057d6e39e29cb",
+    "source": null
+  },
+  "feature-3": {
+    "sourceHash": "placeholder",
+    "configHash": "ac88eba218476a12de1f6c91adc7eaa6c56b39b51ce2a64f7d1dbbdbe044e9c4",
+    "outputHash": "1838b7d42ea9b3b51aa9812a53b4ef1474f960269a33e56291ced89f5f117283",
+    "source": null
+  },
+  "google-rating": {
+    "sourceHash": "e87cc343ec597e88092a0af491332661f63baaee7757b003fcb441d4979917e0",
+    "configHash": "c34dd9b6c55a78b47cf4c27b7862c351d62b1c5f15c98e64608bb14d380f03d9",
+    "outputHash": "5e9f1af481b0a036a89603a354251818d3d5737654ba9066e8af3da5dd2b6bc5",
+    "source": "google-rating.webp"
+  },
+  "hero-showcase": {
+    "sourceHash": "b0efd1b09cef916f366b33722f908b9abf834430877b827d8ae242be94247fd1",
+    "configHash": "5a33e0a54ccce8f6d7fc6c9efb5fef9d113a5c0cb5fd6d79e9ed62bbf0ed58e5",
+    "outputHash": "f0b77971f590c5d8ecd7830e3a461aafaec82c9d8cbaa16ddb4d786f53ef8f8c",
+    "source": "hero-showcase.webp"
+  },
+  "movie-1": {
+    "sourceHash": "87b5f240c4e655b120b59ee46c5af27d7a6ee93fc48c1906f886d8e89d586f65",
+    "configHash": "4e1c0363b9eb5d76668c2e48a2e6fda77371e786f3ef5d31516f2452b16ad184",
+    "outputHash": "276c12df2ac03c6331634effefa57bdecd764bf8412d74400712c5d177fa1ba7",
+    "source": "movie-1.webp"
+  },
+  "movie-2": {
+    "sourceHash": "7f20fce1e991d496eb0ae9b33cf0b5022aa56e98c9546be15c7cdd80b95faf79",
+    "configHash": "04b77d6262da366b35fdf5e063c625f139b3b9c6426a87698749609b27ce6d7d",
+    "outputHash": "d60701bd77828d254f522c7260dc65ddf1fe5009097f473da84ab0b8034e876b",
+    "source": "movie-2.webp"
+  },
+  "movie-3": {
+    "sourceHash": "4108553b0492a75ff15560058de746740cc7484b0d17799a34e94faf26bbead9",
+    "configHash": "454869cdf66f2f56d2508b293812f84e383713a8bf6ed105d134dd750a9c1b69",
+    "outputHash": "f9209f68e3b1488b9e07d354b50d74e3be18781681e03647ed95a0b5059efbe2",
+    "source": "movie-3.webp"
+  },
+  "movie-4": {
+    "sourceHash": "ffdf5c156474d410c1a5341d23e128446a7bd48bfe6646509b032d533ae6578f",
+    "configHash": "01fd6fd478c662626ba671bb6d19c0fb0c07b3550ce20404b5d0facf755f9406",
+    "outputHash": "965742ff0b46fce7b8669c3d79eeadddf969d67c1ecd2d5f592066caf3b988e1",
+    "source": "movie-4.webp"
+  },
+  "movie-5": {
+    "sourceHash": "ece39acd2a8ee27cc73f38a5d42a488c72e4744460304010ce47790e7a4043ff",
+    "configHash": "709d0430efa14ac6a3f15fd4b8315c27a471b37129492cc3ab32235bdb4a1ea2",
+    "outputHash": "5058b7fdcfc6d74bdde9574d4d1ffdbcbfccfca0ea2b07c3a2197385c8eb96e3",
+    "source": "movie-5.webp"
+  },
+  "movie-6": {
+    "sourceHash": "15daf20890d464aa26f1bef70a3066cbfaa04b70a36f9632bd7559d454644a76",
+    "configHash": "0f9973146d6a9f21c4ba4d32a5ce67b6104be9916c78beec37b1445e0e74b842",
+    "outputHash": "b6db87087409b9e3873e9c23394a9df7465fd37687ccc2574b346890bcb76dce",
+    "source": "movie-6.webp"
+  },
+  "movie-7": {
+    "sourceHash": "893c7c2b857e35cf35a2ee4703f242ffc9f639604b5419edb82171819b56588a",
+    "configHash": "15c4fa29f23b7f7ea903b51436af00478324a3ddb84b2b5c528e3ecfb88252c4",
+    "outputHash": "ad36e0d22d3463dd9fe7f368da56b7e47e04ce084bc0e44a52dca50c29e7fa84",
+    "source": "movie-7.webp"
+  },
+  "movie-8": {
+    "sourceHash": "834fa6c20e2aa3629f9be7931f44d7f06ffc6496c4c1a3f606085cd70067f7a4",
+    "configHash": "61bc99cacd6e5a19e59a848ea8705c9dd6caf430b2cdce485de687716d23f915",
+    "outputHash": "7b51f71ab75b7e45da2200b19fcf1ed709292dbe28d9dceaee60e4369674ca84",
+    "source": "movie-8.webp"
+  },
+  "payment-methods": {
+    "sourceHash": "fc28a611ec5dac5e3003585b4cdf34d47368a23a32b5d199d1838e6359e3ddf6",
+    "configHash": "db3a9cc5c85981c6f370aad791e0000be51d23b14877880bec8bf4be741028ee",
+    "outputHash": "a28a4bc19b124a977b52e5a90bcfb011f4485d5830f63ca7ff1605f255cad56a",
+    "source": "payment-methods.webp"
+  },
+  "tv-showcase": {
+    "sourceHash": "5fd7ce5bc1a5e6efb34ba13d2fae3630592c50b06c3c46d4a3dccc8736709c97",
+    "configHash": "a7140b5fb9b478542c0f4499053b501ef076f30a79fb61e040c3eb327793352d",
+    "outputHash": "55a81f0bdfb6d4fd7fde505064c733c9d74c32048eefd8aadb74e989857f4d0f",
+    "source": "tv-showcase.webp"
+  },
+  "vod-1": {
+    "sourceHash": "44567248582f91feaeca580140bd9015bfda302b696c5d35819cd8d0d68102da",
+    "configHash": "0a12f862d04fe0ac8de2c663b7dbecff4409c41775bfa8f631113ddc9f321b4b",
+    "outputHash": "8991f16e9e9755b3b5aa30b820f0303e048da070579e1ec9580af5f31ad1e4a0",
+    "source": "vod-1.webp"
+  },
+  "vod-2": {
+    "sourceHash": "10283e0fc66839e4fa5bcb5c433251baea09f0679c1db6c9c1723e6ddae36fb8",
+    "configHash": "27a0604c8af3d71cfb8c5fc2a011fd76dd1487fdba13fac22519243be6b21a07",
+    "outputHash": "bbfc9ed929a9a7c05800897056bd33d33f180fc18ad9abbbcb09befbbef25ca3",
+    "source": "vod-2.webp"
+  },
+  "vod-3": {
+    "sourceHash": "3896b58d2f6de5a68d251da3d55f9fe085e122e9a41276490e234652c7a9e62c",
+    "configHash": "581bd1bd07053d262293263e98060a9b859cb1dbf81209a9ef92279e5c1c2ce2",
+    "outputHash": "464f8f6527469cdfbd1553a8ffcacaae77799dc0d3eefa6f92596825a2542429",
+    "source": "vod-3.webp"
+  },
+  "vod-4": {
+    "sourceHash": "5cfa737dd77b9b4d76876eb1b4addfbe60b9b726b8c720075cbb6710af36adbd",
+    "configHash": "0561048dbadf5e62bbcd1f037d6ffbc5d7f3031fc889a6037781500268261d95",
+    "outputHash": "c8e640d67a48ac0cf97eff8fe36de8d6bcbc7c4c3dd1b2fa96db73308d791403",
+    "source": "vod-4.webp"
+  },
+  "vod-5": {
+    "sourceHash": "0434a6d829620a4f627401d550a51c2413373c1df9c8ef827afbd5a7da60f647",
+    "configHash": "66d4fcbe2f504b89b854168c42a92d7ad40e92f3b5aeb679dd47fbdcb3d39227",
+    "outputHash": "4a420bb3c8e699e23140a597c73eb5cc455138503e7953269eeb3a1b293f0b87",
+    "source": "vod-5.webp"
+  }
+}
