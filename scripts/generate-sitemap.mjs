@@ -32,5 +32,7 @@ const index = `<?xml version="1.0" encoding="UTF-8"?>
 `;
 
 fs.writeFileSync(path.join(out, 'sitemap-0.xml'), sitemap);
+// Same list at the conventional /sitemap.xml, so that URL never falls through to the app's HTML.
+fs.writeFileSync(path.join(out, 'sitemap.xml'), sitemap);
 fs.writeFileSync(path.join(out, 'sitemap-index.xml'), index);
-console.log(`sitemap: ${unique.length} URLs -> dist/sitemap-index.xml, dist/sitemap-0.xml`);
+console.log(`sitemap: ${unique.length} URLs -> dist/sitemap-index.xml, dist/sitemap-0.xml, dist/sitemap.xml`);
