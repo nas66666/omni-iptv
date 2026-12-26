@@ -2,6 +2,282 @@
 // Add `image: '/images/blog/<slug>.jpg'` to show a cover photo instead of the placeholder.
 export const blogArticles = [
   {
+    slug: 'beste-iptv-aanbieder-nederland-2027',
+    category: 'Uitleg',
+    art: 'Star',
+    date: '2026-12-26',
+    readTime: 8,
+    title: 'Beste IPTV aanbieder Nederland 2027: waar let je op?',
+    description: 'Op zoek naar de beste IPTV aanbieder in Nederland in 2027? Met deze 8 punten vergelijk je IPTV providers op stabiliteit, zenders, prijs, support en betrouwbaarheid.',
+    intro: 'Er zijn in 2027 honderden IPTV aanbieders actief in Nederland, en op het eerste gezicht lijken ze allemaal hetzelfde te beloven: duizenden zenders, 4K en een lage prijs. Toch zijn de verschillen groot zodra u gaat kijken. In deze gids leest u waar de beste IPTV aanbieder zich in onderscheidt, zodat u een provider kiest die ook over een jaar nog werkt.',
+    sections: [
+      {
+        h: 'Waarom kiezen lastig is',
+        p: [
+          'Bijna elke IPTV provider gebruikt dezelfde woorden op zijn website. Het echte verschil zit in dingen die u pas merkt na aankoop: hoe stabiel de servers zijn tijdens een topwedstrijd, hoe snel u antwoord krijgt bij een probleem en of de aanbieder over drie maanden nog bestaat.',
+          'Daarom is het slim om IPTV aanbieders niet alleen op prijs en aantal zenders te vergelijken, maar op een vaste lijst criteria.',
+        ],
+      },
+      {
+        h: '8 punten om IPTV aanbieders te vergelijken',
+        list: [
+          'Stabiliteit: buffert het beeld tijdens live sport op zaterdagavond, het drukste moment van de week?',
+          'Zenderaanbod: staan alle Nederlandse en Belgische zenders erin, met een werkende programmagids (EPG)?',
+          'Beeldkwaliteit: is er echt 4K voor sport en films, of alleen HD met een 4K-label?',
+          'Films en series: hoe groot is de VOD-bibliotheek en hoe snel komen nieuwe titels erbij?',
+          'Support: is er een Nederlandstalige helpdesk via WhatsApp of e-mail, en hoe snel reageert die?',
+          'Proefperiode: kunt u eerst testen op uw eigen apparaat voordat u een heel jaar betaalt?',
+          'Prijs en voorwaarden: één duidelijke prijs, geen automatische verlenging en geen verborgen kosten.',
+          'Betrouwbaarheid: een vaste website, duidelijke contactgegevens en een veilige betaalmethode.',
+        ],
+      },
+      {
+        h: 'Rode vlaggen bij een IPTV provider',
+        list: [
+          'Een prijs die veel lager ligt dan bij andere aanbieders, bijvoorbeeld een jaar voor een paar euro.',
+          'Alleen een wisselend WhatsApp-nummer, zonder website, adres of e-mail.',
+          'Geen proefperiode en de vraag om direct voor een lange periode te betalen.',
+          'Een website die de naam en het logo van een bekende aanbieder nabootst op een ander domein.',
+        ],
+        tip: 'Controleer altijd of u op de officiële website van de aanbieder bent. Bij Omni IPTV is dat omniptv-tv.com.',
+      },
+      {
+        h: 'Wat kost een goede IPTV aanbieder in 2027?',
+        p: [
+          'Een betrouwbaar IPTV abonnement kost in Nederland meestal tussen de €25 voor drie maanden en €50 tot €75 per jaar, afhankelijk van 4K en het aantal schermen. Bij Omni IPTV begint Premium bij €25 per kwartaal en kost het populairste jaarpakket €50. Diamond 4K, met 4K-kwaliteit en voorrang op de snelste servers, kost €75 per jaar inclusief een maand extra.',
+          'Betaalt u veel minder, dan bespaart de aanbieder vaak op servercapaciteit. Dat merkt u vooral tijdens drukke momenten.',
+        ],
+      },
+      {
+        h: 'Zo test u een IPTV aanbieder zelf',
+        steps: [
+          'Vraag een proefperiode aan en installeer de app op het apparaat waarop u echt gaat kijken.',
+          'Test op een druk moment, zoals tijdens een Eredivisie-wedstrijd of op vrijdagavond.',
+          'Kijk of de programmagids klopt en of terugkijken werkt.',
+          'Stuur de helpdesk een vraag en let op hoe snel en duidelijk het antwoord is.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Wat is de beste IPTV aanbieder van Nederland?', a: 'Dat hangt af van wat u belangrijk vindt, maar een goede aanbieder combineert stabiele servers, alle Nederlandse zenders met EPG, Nederlandstalige support en een proefperiode.' },
+      { q: 'Hoeveel zenders heb ik echt nodig?', a: 'De meeste kijkers gebruiken maar een paar honderd zenders. Let vooral op of uw favoriete zenders stabiel werken, niet op het totale aantal.' },
+      { q: 'Kan ik een IPTV aanbieder eerst testen?', a: 'Ja. Bij Omni IPTV kunt u via de pagina Proefabonnement eerst testen op uw eigen apparaat.' },
+    ],
+  },
+  {
+    slug: '4k-iptv-2027',
+    category: 'Uitleg',
+    art: 'Gem',
+    date: '2026-12-26',
+    readTime: 6,
+    title: '4K IPTV in 2027: wat heb je nodig voor haarscherp beeld?',
+    description: 'IPTV in 4K kijken? Lees welke tv, internetsnelheid, apparaat en app je nodig hebt voor 4K IPTV, en waarom niet elke zender in 4K uitzendt.',
+    intro: 'Steeds meer sportwedstrijden, films en series zijn beschikbaar in 4K. Met een 4K IPTV abonnement kijkt u die in vier keer zoveel detail als Full HD. Maar alleen een 4K-pakket is niet genoeg: ook uw tv, internet en apparaat moeten meedoen. In deze gids ziet u precies wat u nodig heeft.',
+    sections: [
+      {
+        h: 'Wat is 4K IPTV?',
+        p: [
+          '4K, ook wel Ultra HD of UHD genoemd, heeft een resolutie van 3840 × 2160 pixels. Dat is vier keer zoveel als Full HD. Vooral op grote schermen vanaf 55 inch ziet u het verschil: gras op het voetbalveld, gezichten in close-up en tekst in beeld zijn veel scherper.',
+          'Met 4K IPTV ontvangt u die beelden via internet. Niet elke zender zendt in 4K uit: meestal gaat het om sportkanalen, speciale 4K-zenders en films en series in de VOD-bibliotheek.',
+        ],
+      },
+      {
+        h: 'Wat heeft u nodig?',
+        list: [
+          'Een 4K-tv, bij voorkeur met HDR.',
+          'Een internetverbinding van minimaal 25 Mbps, liefst 50 Mbps of meer als anderen in huis ook internet gebruiken.',
+          'Een apparaat dat 4K en de codec H.265 (HEVC) ondersteunt, zoals een Fire TV Stick 4K, Nvidia Shield, Formuler-box of een recente Smart TV.',
+          'Een IPTV app die 4K goed afspeelt, zoals TiviMate of IPTV Smarters Pro.',
+          'Een 4K IPTV abonnement, zoals Diamond 4K van Omni IPTV.',
+        ],
+      },
+      {
+        h: 'Netwerkkabel of wifi?',
+        p: ['4K-streams gebruiken veel data. Via wifi kan de snelheid schommelen, zeker als de router ver weg staat. Een netwerkkabel geeft de meest stabiele verbinding. Kan dat niet, gebruik dan een 5 GHz-wifinetwerk of een powerline-adapter.'],
+        tip: 'Test uw snelheid op het apparaat zelf, niet op uw telefoon. Open Speedtest op de tv of box om te zien wat er echt aankomt.',
+      },
+      {
+        h: '4K instellen in de app',
+        steps: [
+          'Kies in uw zenderlijst de groep met 4K- of UHD-zenders.',
+          'Zet in de speler-instellingen de hardware-decoder aan.',
+          'Stel de buffer in op "groot" als het beeld bij het starten even hapert.',
+          'Controleer in de beeldinstellingen van de tv dat de HDMI-ingang op "verbeterd" of "UHD Color" staat.',
+        ],
+      },
+      {
+        h: 'Premium of Diamond 4K?',
+        p: ['Heeft u geen 4K-tv of een langzamere verbinding, dan is Premium in Full HD meestal genoeg. Kijkt u op een groot 4K-scherm en vooral veel live sport, dan geeft Diamond 4K het scherpste beeld en voorrang op de snelste servers tijdens drukke momenten.'],
+      },
+    ],
+    faq: [
+      { q: 'Hoeveel Mbps heb ik nodig voor 4K IPTV?', a: 'Minimaal 25 Mbps per 4K-stream. Met 50 Mbps of meer heeft u marge voor andere apparaten in huis.' },
+      { q: 'Werkt 4K IPTV op elke Smart TV?', a: 'Alleen als de tv 4K en H.265 ondersteunt en er een goede IPTV app voor bestaat. Anders geeft een 4K-streamingstick vaak een beter resultaat.' },
+      { q: 'Zendt elke zender in 4K uit?', a: 'Nee. 4K is vooral beschikbaar voor sport, speciale UHD-zenders en films en series. Andere zenders kijkt u in HD of Full HD.' },
+    ],
+  },
+  {
+    slug: 'mytv-online-3-instellen',
+    category: 'Handleiding',
+    art: 'Box',
+    date: '2026-12-26',
+    readTime: 6,
+    title: 'MyTV Online 3 instellen op je Formuler: complete gids 2027',
+    description: 'MyTV Online 3 instellen op een Formuler box: portal toevoegen, MAC-adres vinden, programmagids laden en de beste instellingen tegen haperend beeld.',
+    intro: 'MyTV Online 3 is de standaard IPTV app op Formuler-boxen zoals de Z11 Pro en Z11 Pro Max. De app is snel en overzichtelijk, maar werkt anders dan apps op een Smart TV: u koppelt uw abonnement via een portal of via Xtream Codes. In deze gids leest u stap voor stap hoe dat werkt.',
+    sections: [
+      {
+        h: 'Voordat u begint',
+        list: [
+          'Een Formuler box met de nieuwste software (Instellingen > Systeemupdate).',
+          'Uw IPTV inloggegevens: een portal-URL (MAC-koppeling) of Xtream Codes-gegevens.',
+          'Bij een portal: het MAC-adres van uw box, dat de aanbieder aan uw abonnement koppelt.',
+        ],
+      },
+      {
+        h: 'Het MAC-adres vinden',
+        steps: [
+          'Open MyTV Online 3.',
+          'Het MAC-adres staat onderaan het startscherm, of onder Instellingen > Info.',
+          'Stuur dit adres naar uw IPTV aanbieder als u met een portal werkt.',
+        ],
+        tip: 'Het MAC-adres begint bij Formuler meestal met 00:1E:B8. Typ het nauwkeurig over: één verkeerd teken en de portal werkt niet.',
+      },
+      {
+        h: 'Portal of Xtream Codes toevoegen',
+        steps: [
+          'Kies in MyTV Online 3 "Add Portal" of "Portal toevoegen".',
+          'Voor een portal: vul een naam en de portal-URL in die u van uw aanbieder kreeg.',
+          'Voor Xtream Codes: kies het type Xtream Codes en vul de server-URL, gebruikersnaam en het wachtwoord in.',
+          'Sla op en kies de nieuwe portal. De zenders, films en series worden geladen.',
+        ],
+      },
+      {
+        h: 'Programmagids (EPG) laden',
+        p: ['Bij de meeste aanbieders laadt de programmagids automatisch. Is hij leeg, ga dan naar de instellingen van de portal en kies "EPG vernieuwen". Wacht een paar minuten: het laden van een volledige gids kan even duren.'],
+      },
+      {
+        h: 'Beste instellingen tegen haperend beeld',
+        list: [
+          'Gebruik een netwerkkabel in plaats van wifi.',
+          'Zet de buffer in de spelerinstellingen op "groot".',
+          'Schakel automatisch starten van de laatste zender uit als de box traag opstart.',
+          'Herstart de box na een update of als hij lang heeft aangestaan.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is MyTV Online 3 gratis?', a: 'Ja, de app zit standaard op Formuler-boxen. U heeft alleen een IPTV abonnement nodig voor de zenders.' },
+      { q: 'Werkt MyTV Online 3 op andere apparaten?', a: 'Nee, de app is gemaakt voor Formuler-boxen. Op andere apparaten gebruikt u bijvoorbeeld TiviMate of IPTV Smarters Pro.' },
+      { q: 'Mijn portal laadt niet, wat nu?', a: 'Controleer of het MAC-adres goed is doorgegeven en of de portal-URL precies klopt, inclusief /c/ aan het einde als uw aanbieder dat opgeeft.' },
+    ],
+  },
+  {
+    slug: 'net-iptv-installeren',
+    category: 'Handleiding',
+    art: 'Tv',
+    date: '2026-12-26',
+    readTime: 5,
+    title: 'Net IPTV installeren en activeren op je Smart TV (2027)',
+    description: 'Net IPTV installeren op een Samsung, LG of Android TV: zo vind je het MAC-adres, upload je je playlist en activeer je de app.',
+    intro: 'Net IPTV is een eenvoudige IPTV player voor Smart TV’s, vooral populair op Samsung en LG. U zet uw zenderlijst er niet op de tv zelf in, maar via de website van Net IPTV, met het MAC-adres van uw tv. In deze handleiding leest u hoe dat in een paar minuten lukt.',
+    sections: [
+      {
+        h: 'Wat heeft u nodig?',
+        list: [
+          'Een Samsung (Tizen), LG (webOS) of Android TV.',
+          'Uw M3U-link van uw IPTV abonnement, te vinden in de bevestigingsmail.',
+          'Een telefoon of computer om de playlist te uploaden.',
+        ],
+      },
+      {
+        h: 'Net IPTV installeren',
+        steps: [
+          'Open de app-store van uw tv en zoek naar "Net IPTV".',
+          'Installeer de app en open hem.',
+          'Op het scherm verschijnen het MAC-adres en een code. Noteer ze of maak een foto.',
+        ],
+      },
+      {
+        h: 'Uw playlist uploaden',
+        steps: [
+          'Ga op uw telefoon of computer naar de officiële website van Net IPTV.',
+          'Vul het MAC-adres van uw tv in.',
+          'Kies "Playlist toevoegen" en plak uw M3U-link.',
+          'Start de app op uw tv opnieuw. Uw zenders worden nu geladen.',
+        ],
+        tip: 'Plak de M3U-link in één keer, zonder spaties aan het begin of einde. Een extra spatie is de meest voorkomende reden dat de lijst niet laadt.',
+      },
+      {
+        h: 'Activeren na de proefperiode',
+        p: ['Net IPTV is na installatie een korte periode gratis te gebruiken. Daarna activeert u de app met een eenmalige licentie per tv, die u op de website van Net IPTV betaalt. Die licentie staat los van uw IPTV abonnement: Net IPTV is alleen de speler, de zenders komen van uw aanbieder.'],
+      },
+      {
+        h: 'Problemen oplossen',
+        list: [
+          'Zenders laden niet: controleer de M3U-link en upload de playlist opnieuw.',
+          'Geen programmagids: voeg de EPG-link van uw aanbieder toe op de website van Net IPTV.',
+          'Beeld hapert: herstart de tv en gebruik indien mogelijk een netwerkkabel.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is Net IPTV hetzelfde als een IPTV abonnement?', a: 'Nee. Net IPTV is alleen de app om zenders af te spelen. U heeft daarnaast een IPTV abonnement nodig.' },
+      { q: 'Werkt Net IPTV met Xtream Codes?', a: 'Net IPTV werkt vooral met M3U-links. Vraag uw aanbieder om de M3U-link als u alleen Xtream Codes-gegevens heeft.' },
+    ],
+  },
+  {
+    slug: 'iptv-kodi-instellen',
+    category: 'Handleiding',
+    art: 'Monitor',
+    date: '2026-12-26',
+    readTime: 6,
+    title: 'IPTV op Kodi instellen in 2027: stap voor stap met PVR IPTV Simple Client',
+    description: 'IPTV kijken via Kodi? Zo installeer je de PVR IPTV Simple Client, voeg je je M3U-link en programmagids toe en kijk je live tv in Kodi.',
+    intro: 'Kodi is een gratis mediaspeler die werkt op Windows, Mac, Android, Fire TV en Raspberry Pi. Met de officiële add-on PVR IPTV Simple Client kijkt u live tv met een volledige programmagids, direct in Kodi. In deze gids leest u hoe u dat instelt.',
+    sections: [
+      {
+        h: 'Wat heeft u nodig?',
+        list: [
+          'Kodi 21 of nieuwer, te downloaden via kodi.tv of de app-store van uw apparaat.',
+          'De M3U-link van uw IPTV abonnement.',
+          'Optioneel: de EPG-link (XMLTV) voor de programmagids.',
+        ],
+      },
+      {
+        h: 'PVR IPTV Simple Client installeren',
+        steps: [
+          'Open Kodi en ga naar Instellingen (het tandwiel) > Add-ons.',
+          'Kies "Installeren vanuit repository" > Kodi Add-on repository > PVR clients.',
+          'Selecteer "PVR IPTV Simple Client" en kies Installeren.',
+        ],
+        tip: 'Gebruik alleen de officiële Kodi-repository. Add-ons van onbekende bronnen kunnen uw apparaat onveilig maken.',
+      },
+      {
+        h: 'Uw M3U-link en programmagids toevoegen',
+        steps: [
+          'Open de instellingen van PVR IPTV Simple Client en kies "Add add-on configuration".',
+          'Onder "General": kies bij Location "Remote path (Internet address)" en plak uw M3U-link.',
+          'Onder "EPG": plak de EPG-link van uw aanbieder.',
+          'Sla op en herstart Kodi. Onder "TV" in het hoofdmenu ziet u nu uw zenders.',
+        ],
+      },
+      {
+        h: 'Kodi sneller en stabieler maken',
+        list: [
+          'Zet onder Instellingen > PVR & Live TV "Zenders laden bij opstarten" alleen aan als u het nodig heeft.',
+          'Gebruik een netwerkkabel voor de meest stabiele stream.',
+          'Zet hardware-versnelling aan onder Instellingen > Speler > Video.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is IPTV via Kodi legaal?', a: 'Kodi zelf is legaal. Of het kijken legaal is, hangt af van de bron van de zenders. Gebruik een aanbieder met duidelijke voorwaarden.' },
+      { q: 'Kan ik films en series uit mijn abonnement in Kodi kijken?', a: 'PVR IPTV Simple Client is bedoeld voor live tv. Voor films en series werkt een app als TiviMate of IPTV Smarters Pro vaak prettiger.' },
+      { q: 'Mijn programmagids blijft leeg, wat nu?', a: 'Controleer de EPG-link en wacht na het opslaan een paar minuten. Herstart Kodi als de gids daarna nog leeg is.' },
+    ],
+  },
+  {
     slug: 'wat-is-iptv',
     category: 'Uitleg',
     art: 'BookOpen',
