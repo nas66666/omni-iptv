@@ -2,11 +2,12 @@
 // title, description, canonical URL and page content, so Google can index each page.
 import fs from 'node:fs';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 import { articles } from '../src/data/articles.js';
 import { pages } from '../src/data/pages.js';
 
 const dist = path.resolve('dist');
-const { render } = await import(path.resolve('dist-ssr/entry-server.js'));
+const { render } = await import(pathToFileURL(path.resolve('dist-ssr/entry-server.js')).href);
 const template = fs.readFileSync(path.join(dist, 'index.html'), 'utf8');
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 
