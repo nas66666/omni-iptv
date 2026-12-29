@@ -2,6 +2,126 @@
 // Add `image: '/images/blog/<slug>.jpg'` to show a cover photo instead of the placeholder.
 export const blogArticles = [
   {
+    slug: 'flix-iptv-installeren',
+    category: 'Handleiding',
+    art: 'Tv',
+    date: '2026-12-29',
+    readTime: 6,
+    title: 'Flix IPTV installeren op Samsung, LG en Android TV (2027)',
+    description: 'Flix IPTV installeren en instellen: zo vind je het MAC-adres, upload je je M3U-playlist via de website en activeer je de app na de proefperiode.',
+    intro: 'Flix IPTV is een populaire IPTV player voor Smart TV’s, Android TV en Fire TV. De app heeft een modern menu met aparte rijen voor live tv, films en series. Net als bij veel tv-apps zet u uw zenderlijst er niet op de tv zelf in, maar via de website van Flix IPTV met het MAC-adres van uw toestel. In deze gids leest u stap voor stap hoe dat werkt.',
+    sections: [
+      {
+        h: 'Op welke apparaten werkt Flix IPTV?',
+        list: [
+          'Samsung Smart TV (Tizen) en LG Smart TV (webOS), via de app-store van de tv.',
+          'Android TV, Google TV en Android boxen, via de Google Play Store.',
+          'Amazon Fire TV Stick, via de Amazon Appstore of de app Downloader.',
+        ],
+        tip: 'Vindt u Flix IPTV niet in de app-store van uw tv? Dan ondersteunt uw tv-model de app waarschijnlijk niet. Een Fire TV Stick of Android box is dan het eenvoudigste alternatief.',
+      },
+      {
+        h: 'Flix IPTV installeren',
+        steps: [
+          'Open de app-store van uw tv of streamingapparaat en zoek naar "Flix IPTV".',
+          'Installeer de app en open hem.',
+          'Op het startscherm ziet u het MAC-adres van uw toestel. Noteer het of maak er een foto van.',
+        ],
+      },
+      {
+        h: 'Uw playlist uploaden',
+        steps: [
+          'Ga op uw telefoon of computer naar de officiële website van Flix IPTV en open de pagina voor het uploaden van een playlist.',
+          'Vul het MAC-adres van uw tv in, precies zoals het op het scherm staat.',
+          'Plak de M3U-link uit uw Omni IPTV bevestigingsmail en geef de playlist een naam.',
+          'Bevestig en start de app op uw tv opnieuw. De zenders, films en series worden nu geladen.',
+        ],
+        tip: 'Kopieer de M3U-link in één keer uit de e-mail, zonder spatie aan het begin of eind. Een verkeerd teken in het MAC-adres of de link is de meest voorkomende reden dat de lijst niet laadt.',
+      },
+      {
+        h: 'Activeren na de proefperiode',
+        p: [
+          'Flix IPTV is na de installatie een korte periode gratis te gebruiken. Daarna activeert u de app per toestel met een betaalde licentie, die u op de website van Flix IPTV koopt. Bekijk de actuele prijs en voorwaarden op die website, want die kunnen veranderen.',
+          'Let op: de licentie is alleen voor de app. De zenders komen uit uw IPTV abonnement. U betaalt dus twee dingen apart: de player en het abonnement.',
+        ],
+      },
+      {
+        h: 'Problemen oplossen',
+        list: [
+          'De playlist laadt niet: controleer het MAC-adres en de M3U-link en upload de playlist opnieuw.',
+          'Geen programmagids: wacht na het laden een paar minuten en vernieuw de EPG in de instellingen van de app.',
+          'Het beeld hapert: herstart de tv en gebruik waar mogelijk een netwerkkabel in plaats van wifi.',
+          'Na een fabrieksreset werkt de app niet meer: het MAC-adres kan dan zijn veranderd. Upload de playlist opnieuw met het nieuwe adres.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is Flix IPTV een IPTV abonnement?', a: 'Nee. Flix IPTV is alleen een app om zenders af te spelen. U heeft daarnaast een IPTV abonnement nodig, zoals Premium of Diamond 4K van Omni IPTV.' },
+      { q: 'Werkt Flix IPTV met Xtream Codes?', a: 'Flix IPTV werkt het eenvoudigst met een M3U-link. Heeft u alleen Xtream Codes-gegevens, vraag dan de M3U-link aan bij de klantenservice.' },
+      { q: 'Kan ik Flix IPTV op meerdere tv’s gebruiken?', a: 'Ja, maar elk toestel heeft een eigen MAC-adres en een eigen licentie. Let ook op hoeveel schermen uw abonnement tegelijk toestaat.' },
+    ],
+  },
+  {
+    slug: 'smart-iptv-app-instellen',
+    category: 'Handleiding',
+    art: 'Monitor',
+    date: '2026-12-29',
+    readTime: 6,
+    title: 'Smart IPTV app instellen in 2027: playlist uploaden en activeren',
+    description: 'Smart IPTV (SIPTV) instellen op je Samsung of LG tv: MAC-adres vinden, M3U-playlist uploaden via de website, activeren en veelvoorkomende fouten oplossen.',
+    intro: 'Smart IPTV, ook wel SIPTV genoemd, is een van de oudste en bekendste IPTV apps voor Smart TV’s. De app is eenvoudig: u ziet een lijst met zenders en kunt direct kijken. Ook hier zet u uw zenderlijst via een website op de tv, met het MAC-adres van uw toestel. Deze gids laat zien hoe u dat doet en waar u op moet letten.',
+    sections: [
+      {
+        h: 'Is Smart IPTV geschikt voor u?',
+        p: ['Smart IPTV is vooral handig als u een oudere of eenvoudige Smart TV heeft en alleen live tv wilt kijken. De app is minder uitgebreid dan bijvoorbeeld TiviMate of IBO Player Pro: films en series zijn er minder overzichtelijk in. Wilt u vooral VOD kijken, kies dan een app met aparte menu’s voor films en series.'],
+        list: [
+          'Werkt op veel Samsung- en LG-tv’s en op Android TV.',
+          'Eenvoudig menu, geschikt voor live zenders.',
+          'Werkt met een M3U-link, niet met Xtream Codes-inloggegevens.',
+        ],
+      },
+      {
+        h: 'De app installeren en het MAC-adres vinden',
+        steps: [
+          'Open de app-store van uw tv en zoek naar "Smart IPTV".',
+          'Installeer de app en open hem.',
+          'Het MAC-adres van uw tv staat op het scherm. Noteer het nauwkeurig.',
+        ],
+        tip: 'Staat Smart IPTV niet in de app-store van uw tv? Dan is de app voor uw model niet beschikbaar. Kies in dat geval een andere app of een streamingstick.',
+      },
+      {
+        h: 'Uw M3U-playlist uploaden',
+        steps: [
+          'Ga op uw telefoon of computer naar de officiële website van Smart IPTV (siptv.eu) en open de pagina voor het uploaden van een playlist.',
+          'Vul het MAC-adres van uw tv in.',
+          'Plak de M3U-link uit uw Omni IPTV bevestigingsmail.',
+          'Bevestig en start de app op uw tv opnieuw. De zenderlijst wordt nu geladen.',
+        ],
+      },
+      {
+        h: 'Activeren na de proefperiode',
+        p: [
+          'Smart IPTV is na de installatie een korte periode gratis te gebruiken. Daarna activeert u de app met een eenmalige licentie per tv, die u op de website van Smart IPTV betaalt. De actuele prijs ziet u op die website.',
+          'Ook hier geldt: de licentie is voor de app, niet voor de zenders. Uw zenders komen uit uw IPTV abonnement.',
+        ],
+      },
+      {
+        h: 'Veelvoorkomende fouten',
+        list: [
+          'Fout bij het laden van de playlist: controleer of u een M3U-link gebruikt en geen Xtream Codes-gegevens.',
+          'Verkeerde tv gekoppeld: het MAC-adres op de website moet precies overeenkomen met dat op het scherm.',
+          'Geen programmagids: Smart IPTV leest de EPG uit de playlist. Vraag uw aanbieder om een M3U-link met EPG.',
+          'Zenders starten traag: herstart de tv en gebruik een netwerkkabel als dat kan.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Wat is het verschil tussen Smart IPTV en een IPTV abonnement?', a: 'Smart IPTV is alleen de app. Het IPTV abonnement levert de zenders, films en series die u in de app bekijkt.' },
+      { q: 'Werkt Smart IPTV met Xtream Codes?', a: 'Nee, Smart IPTV werkt met een M3U-link. Vraag de M3U-link aan bij uw aanbieder als u alleen Xtream Codes-gegevens heeft.' },
+      { q: 'Moet ik na een fabrieksreset opnieuw betalen?', a: 'Meestal niet, zolang het MAC-adres van de tv hetzelfde blijft. Upload alleen uw playlist opnieuw.' },
+    ],
+  },
+  {
     slug: 'beste-iptv-aanbieder-nederland-2027',
     category: 'Uitleg',
     art: 'Star',
